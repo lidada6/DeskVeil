@@ -4,6 +4,12 @@ bin/
 *.pdb
 *.user
 
+# 运行依赖与本地打包产物
+app/node_modules/
+release/
+preview/
+app/core/DeskVeilCore.exe
+
 # 系统垃圾
 Thumbs.db
 desktop.ini
